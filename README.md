@@ -2,6 +2,13 @@
 
 ---
 
+## Link YT
+
+https://youtu.be/0N7Qfk63tfo
+
+
+---
+
 ## Descripción del Proyecto
 
 Programa desarrollado en lenguaje C con ensamblador para arquitectura x86-64 que compara el rendimiento de una función escrita en C puro (`maximo_c`) frente a su equivalente optimizada en ensamblador (`maximo_asm`) para encontrar el valor máximo dentro de un arreglo de 10,000,000 de enteros de 64 bits.
